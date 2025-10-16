@@ -1,0 +1,325 @@
+.profile {
+  background-color: #f5f5f5;
+  padding: 2rem 0;
+  min-height: calc(100vh - 80px);
+
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 2rem;
+  }
+
+  .profile-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    padding: 2rem;
+  }
+
+  .header-section {
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      color: #333;
+    }
+
+    .profile-image {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #1dbf73;
+      margin: 0 auto 1rem;
+      display: block;
+    }
+
+    .user-type {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #f5f5f5;
+      padding: 0.7rem 1.2rem;
+      border-radius: 20px;
+      font-size: 1.1rem;
+      color: #555;
+      margin: 0 auto;
+      
+      svg {
+        margin-right: 0.5rem;
+        color: #1dbf73;
+        font-size: 1.2rem;
+      }
+    }
+  }
+
+  .info-section {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #eee;
+
+    &:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 1.5rem;
+      color: #333;
+      display: flex;
+      align-items: center;
+      font-weight: 500;
+
+      svg {
+        margin-right: 0.6rem;
+        color: #1dbf73;
+        font-size: 1.4rem;
+      }
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+
+      .contact-item {
+        display: flex;
+        flex-direction: column;
+
+        label {
+          font-size: 1.1rem;
+          color: #777;
+          margin-bottom: 0.7rem;
+          display: flex;
+          align-items: center;
+
+          svg {
+            margin-right: 0.5rem;
+            color: #1dbf73;
+            width: 18px;
+          }
+        }
+
+        .value {
+          color: #333;
+          font-weight: 500;
+          word-break: break-word;
+          font-size: 1.2rem;
+          line-height: 1.5;
+        }
+      }
+    }
+
+    .about-content {
+      line-height: 1.8;
+      color: #555;
+      word-wrap: break-word;
+      font-size: 1.2rem;
+      padding: 0.5rem;
+    }
+
+    .wallet-container {
+      .wallet-title {
+        font-weight: 500;
+        margin-bottom: 1rem;
+        color: #555;
+        font-size: 1.1rem;
+      }
+
+      .wallet-display {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 1rem;
+        
+        .wallet-item {
+          display: flex;
+          align-items: center;
+          background: #f9f9f9;
+          padding: 0.5rem 1rem;
+          border-radius: 4px;
+          border: 1px solid #eee;
+          max-width: 100%;
+          overflow: hidden;
+
+          img {
+            width: 24px;
+            height: 24px;
+            margin-right: 0.5rem;
+            object-fit: contain;
+          }
+
+          span {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            color: #555;
+            font-size: 1.1rem;
+          }
+        }
+
+        .wallet-info.no-wallet {
+          display: flex;
+          flex-direction: column;
+          gap: 0.75rem;
+          padding: 1rem;
+          background: #f9f9f9;
+          border-radius: 4px;
+          border: 1px solid #eee;
+          width: 100%;
+
+          span {
+            color: #777;
+            font-style: italic;
+            font-size: 1.1rem;
+          }
+
+          .add-wallet-btn {
+            align-self: flex-start;
+          }
+        }
+
+        .add-wallet-btn {
+          display: inline-block;
+          color: #1dbf73;
+          text-decoration: none;
+          font-weight: 500;
+          padding: 0.5rem 1rem;
+          background-color: #f0fff5;
+          border-radius: 4px;
+          border: 1px solid #d7f5e5;
+          transition: all 0.2s;
+
+          &:hover {
+            background-color: #e0ffec;
+            color: darken(#1dbf73, 10%);
+          }
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 1rem 0;
+
+    .container {
+      padding: 0 1rem;
+    }
+
+    .profile-card {
+      padding: 1.5rem;
+    }
+
+    .contact-grid {
+      grid-template-columns: 1fr !important;
+      gap: 1rem !important;
+    }
+
+    .wallet-display {
+      flex-direction: column;
+      align-items: flex-start !important;
+
+      .wallet-item {
+        width: 100%;
+      }
+    }
+  }
+
+  // Wallet Modal Styles
+  .wallet-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+
+  .modal-content {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 400px;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    h3 {
+      font-size: 1.3rem;
+      margin-bottom: 1.5rem;
+      color: #333;
+      text-align: center;
+    }
+  }
+
+  .wallet-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .wallet-option {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid #e4e5e7;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s;
+
+    &:hover {
+      background-color: #f0faf5;
+      border-color: #1dbf73;
+    }
+
+    .wallet-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background-color: #f8f9fa;
+      border-radius: 50%;
+    }
+
+    .wallet-name {
+      font-weight: 500;
+      color: #333;
+    }
+  }
+
+  .modal-actions {
+    display: flex;
+    justify-content: center;
+
+    .close-button {
+      padding: 0.75rem 2rem;
+      background-color: #74767e;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.2s;
+
+      &:hover {
+        background-color: #62646a;
+      }
+    }
+  }
+} 

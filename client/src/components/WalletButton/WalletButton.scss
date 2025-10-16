@@ -1,0 +1,39 @@
+.wallet-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    .wallet-adapter-button {
+        background-color: #512da8;
+        border: none;
+        border-radius: 4px;
+        color: white;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 600;
+        height: 40px;
+        padding: 0 20px;
+        transition: background-color 0.2s;
+
+        &:hover {
+            background-color: #673ab7;
+        }
+
+        &:disabled {
+            background-color: #9e9e9e;
+            cursor: not-allowed;
+        }
+    }
+
+    .wallet-info {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 14px;
+        color: #666;
+
+        .wallet-name {
+            font-weight: 500;
+        }
+    }
+} 

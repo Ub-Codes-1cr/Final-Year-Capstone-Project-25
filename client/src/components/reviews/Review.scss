@@ -1,0 +1,114 @@
+.review {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #e4e5e7;
+    border-radius: 4px;
+    background-color: white;
+
+    .user {
+        display: flex;
+        align-items: center;
+        margin-bottom: 15px;
+
+        .pp {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+
+        .info {
+            span {
+                font-weight: 600;
+                font-size: 16px;
+                color: #404145;
+            }
+
+            .country {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                color: #74767e;
+                font-size: 14px;
+            }
+        }
+    }
+
+    .stars {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        margin-bottom: 15px;
+
+        img {
+            width: 20px;
+            height: 20px;
+            opacity: 0.3;
+
+            &.active {
+                opacity: 1;
+            }
+        }
+
+        span {
+            margin-left: 10px;
+            font-weight: 600;
+            color: #404145;
+        }
+    }
+
+    p {
+        color: #404145;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .helpful {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding-top: 15px;
+        border-top: 1px solid #e4e5e7;
+
+        span {
+            color: #74767e;
+            font-size: 14px;
+        }
+
+        .helpful-btn {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            padding: 8px 12px;
+            border: 1px solid #e4e5e7;
+            border-radius: 4px;
+            background: white;
+            cursor: pointer;
+            transition: all 0.2s ease;
+
+            &:hover {
+                background: #f7f7f7;
+            }
+
+            &.active {
+                background: #1dbf73;
+                border-color: #1dbf73;
+                color: white;
+
+                img {
+                    filter: brightness(0) invert(1);
+                }
+            }
+
+            img {
+                width: 16px;
+                height: 16px;
+            }
+
+            span {
+                color: inherit;
+            }
+        }
+    }
+} 

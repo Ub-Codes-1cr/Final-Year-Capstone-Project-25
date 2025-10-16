@@ -1,0 +1,17 @@
+export { default as Home } from './Home/Home';
+export { default as Gig } from './Gig/Gig';
+export { default as Gigs } from './Gigs/Gigs';
+export { default as Orders } from './Orders/Orders';
+export { default as MyGigs } from './MyGigs/MyGigs';
+export { default as Add } from './Add/Add';
+export { default as Message } from './Message/Message';
+export { default as Messages } from './Messages/Messages';
+export { default as Login } from './Auth/Login/Login';
+export { default as Register } from './Auth/Register/Register';
+export { default as NotFound } from './NotFound/NotFound';
+export { default as AllGigs } from "./allGigs/AllGigs";
+export { default as AllPortfolios } from './allPortfolios/AllPortfolios';
+export { default as Profile } from './profile/Profile';
+export { default as EditProfile } from './EditProfile/EditProfile';
+export { default as CryptoCheckout } from './CryptoCheckout/CryptoCheckout';
+export { default as PaymentSuccess } from './PaymentSuccess/PaymentSuccess';
