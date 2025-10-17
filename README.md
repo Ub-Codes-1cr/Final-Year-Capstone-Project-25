@@ -15,12 +15,12 @@
 
 ```
 PUWork/
-├── client/                 # Frontend React application
-│   ├── public/            # Static files
-│   │   └── media/        # Image assets
-│   ├── src/              # Source code
-│   │   ├── atoms/        # Recoil atoms
-│   │   ├── components/   # React components
+├── client/              # Frontend React application
+│   ├── public/          # Static files
+│   │   └── media/       # Image assets
+│   ├── src/             # Source code
+│   │   ├── atoms/       # Recoil atoms
+│   │   ├── components/  # React components
 │   │   ├── data/        # Static data files
 │   │   ├── pages/       # Page components
 │   │   ├── reducers/    # State management
@@ -34,7 +34,7 @@ PUWork/
 │   ├── vite.config.js   # Vite configuration
 │   └── package.json     # Frontend dependencies
 │
-├── server/                # Backend Node.js application
+├── server/              # Backend Node.js application
 │   ├── src/             # Source code
 │   │   ├── configs/     # Configuration files
 │   │   ├── controllers/ # Route controllers
@@ -219,32 +219,6 @@ npm run dev      # Start server with nodemon
 - Cryptocurrency Payments: Pay for services using various cryptocurrencies.
 - Web3 Wallet Integration: Connect your MetaMask wallet seamlessly.
 
-
-<br />
-
-### 🚀 Advanced Features
-
-- Chat with Buyers: Sellers can interact with potential buyers in real-time.
-- Chat with Sellers: Buyers can discuss details directly with sellers.
-- Create New Gigs: Easily create and publish new gigs.
-- Seller-Exclusive Deletion: Only sellers can delete their gigs.
-- Buyer Reviews: Buyers can leave comments and rate gigs with stars.
-- Price Range Filtering: Filter gigs based on your budget.
-- Sort Gigs: Organize gigs based on various criteria.
-- My Orders Section: View details of all the gigs you've purchased.
-- Review and Rate Gigs: Provide feedback and star ratings for gigs you've ordered.
-- Cryptocurrency Integration: 
-  - Multiple cryptocurrency support (ETH, and other ERC-20 tokens)
-  - Real-time crypto price conversion
-  - Transaction history tracking
-  - Smart contract integration for secure payments
-  - Automated payment verification
-- Crypto Wallet Features:
-  - Easy wallet connection
-  - Transaction status tracking
-  - Gas fee estimation
-  - Network switching support
-  - Transaction confirmation notifications
 
 <br />
 
