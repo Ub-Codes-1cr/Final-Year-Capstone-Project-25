@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://final-year-capstone-project-25.pages.dev/sitemap.xml

@@ -1,0 +1,6 @@
+name = "final-year-capstone-project-25-api"
+main = "worker.js"
+compatibility_date = "2027-01-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://final-year-capstone-project-25.pages.dev"
